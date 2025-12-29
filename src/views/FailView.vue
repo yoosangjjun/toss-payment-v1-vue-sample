@@ -18,7 +18,7 @@
     </div>
 
     <div class="mt-24">
-      <button class="btn" @click="$router.push('/checkout')">다시 시도</button>
+      <button class="btn btn-block" @click="$router.push('/checkout')">다시 시도</button>
     </div>
   </div>
 </template>
